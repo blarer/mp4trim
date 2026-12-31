@@ -15,7 +15,7 @@ MP4 that fits Discord's upload limit, or a GIF.
 | Button | Result | Size |
 | --- | --- | --- |
 | **Trim** | A lossless cut (stream copy). Every track and all Dolby Vision and HDR10 metadata stay as they were. Takes seconds. | Same bitrate as the source. A 67 Mbps clip is about 8 MB per second. |
-| **Discord** | An H.264 MP4 (NVENC on NVIDIA GPUs, x264 otherwise) at a bitrate worked out from your Discord limit. The real size is checked afterwards, and the clip is encoded again at a lower bitrate if it came out too big. | Under the limit you picked. |
+| **Discord** | An H.264 MP4 (NVENC on NVIDIA GPUs, x264 otherwise) at a bitrate worked out from your Discord limit. The real size is checked afterwards, and the clip is encoded again at a lower bitrate if it came out too big. | Under the limit you picked, or it tells you to pick a shorter range. |
 | **GIF** | A palette GIF. Size and frame rate step down until it fits. | Under the limit, or it tells you to pick a shorter range. |
 
 Every export is copied to the clipboard as a file, so Ctrl+V puts it straight
